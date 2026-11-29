@@ -52,7 +52,7 @@
 | Урок                            |
 | ------------------------------- |
 | [[Book1/22. Pangrams\|22. Pangrams]]                |
-| [[Book1/23. Nonsense\|23. Nonsense]]                |
+| [[Book1/23. Memory Hacks & Spaced Repetition\|23. Memory Hacks & Spaced Repetition]] |
 | [[Book1/24. Rivers of Babylon\|24. Rivers of Babylon]]       |
 | [[Book1/25. Matrix Overloaded\|25. Matrix Overloaded]]       |
 | [[Book1/26. Parrot method\|26. Parrot method]]           |
@@ -145,7 +145,7 @@
 | [[Book1/82. Weather & Seasons\|82. Weather & Seasons]]                      |
 | [[Book1/83. Clothes & Appearance\|83. Clothes & Appearance]]                         |
 | [[Book1/84. House & Furniture\|84. House & Furniture]]                               |
-| [[Book1/85. Memory Hacks & Spaced Repetition\|85. Memory Hacks & Spaced Repetition]] |
+| [[Book1/85. Nonsense\|85. Nonsense]]                               |
 | [[Book1/86. Jobs & Professions\|86. Jobs & Professions]]                         |
 | [[Book1/87. Time & Daily Routine\|87. Time & Daily Routine]]                     |
 | [[Book1/88. Hobbies & Interests\|88. Hobbies & Interests]]                           |
